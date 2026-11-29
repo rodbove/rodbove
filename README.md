@@ -5,7 +5,7 @@
 <br/>
 
 <div align="center">
-  <img src="stats.svg?v=202611281538" alt="mello's stats" width="800" />
+  <img src="stats.svg?v=202611291539" alt="mello's stats" width="800" />
 </div>
 
 <br/>
